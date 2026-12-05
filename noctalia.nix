@@ -47,9 +47,13 @@
           };
         };
 
+        shell.animatio = {
+          enabled = false;
+        };
+
         shell.launcher = {
-            categories = false;
-            compact = false;
+          layout = "simple";
+          categories = false;
         };
 
         wallpaper = {
@@ -77,11 +81,8 @@
 
           per_monitor_directories = true;
 
-          animations = {
+          automation = {
             enabled = false;
-            interval_seconds = 1800;
-            order = "random";
-            recursive = true;
           };
 
           monitor = {
@@ -125,7 +126,7 @@
 
         idle = {
           behavior = {
-            screen_off = {
+            screen-off = {
               enabled = true;
               action = "screen_off";
               timeout = 600;
