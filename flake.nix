@@ -46,7 +46,7 @@
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
-              backupFileExtension = "bak";
+              backupFileExtension = "backup";
               extraSpecialArgs = { inherit inputs; };
               users.wiqht = {
                 imports = [
