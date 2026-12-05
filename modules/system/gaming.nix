@@ -16,7 +16,7 @@
         "-W2560 -H1440 -r360"
         "-f"
         "--force-grab-cursor"
-        "--mouse-sensitivity 1.8"
+        "--mouse-sensitivity 2"
       ];
     };
 
