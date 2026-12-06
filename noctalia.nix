@@ -104,11 +104,6 @@
               action = "screen_off";
               timeout = 600;
             };
-            lock = {
-              enabled = true;
-              action = "lock";
-              timeout = 1500;
-            };
           };
         };
 
