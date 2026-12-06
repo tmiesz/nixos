@@ -17,6 +17,10 @@
           builtin = "Catppuccin";
         };
 
+        audio = {
+          enable_sounds = false;
+        };
+
         bar = {
           main = {
             enabled = true;
@@ -47,7 +51,7 @@
           };
         };
 
-        shell.animatio = {
+        shell.animation = {
           enabled = false;
         };
 
