@@ -7,7 +7,10 @@
 {
   imports =
     builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./modules/system)
-    ++ [ ./hardware-configuration.nix ];
+    ++ [
+      ./hardware-configuration.nix
+      ./modules/packages/wootility.nix
+    ];
 
   services.xserver.xkb = {
     layout = "us";
