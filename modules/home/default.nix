@@ -4,7 +4,6 @@
   imports = builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./settings);
 
   programs = {
-    mpv.enable = true;
     librewolf.enable = true;
     obsidian.enable = true;
     ssh.enable = true;
