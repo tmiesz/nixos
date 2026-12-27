@@ -8,7 +8,7 @@
     };
   };
 
-  environment.systemPackages = with pkgs; [
-    python3
+  environment.systemPackages = [
+    pkgs.python3
   ];
 }

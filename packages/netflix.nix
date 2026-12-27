@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    netflix
+  environment.systemPackages = [
+    pkgs.netflix
   ];
 }

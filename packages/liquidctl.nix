@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    liquidctl
+  environment.systemPackages = [
+    pkgs.liquidctl
   ];
 }

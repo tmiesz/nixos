@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    logseq
+  environment.systemPackages = [
+    pkgs.logseq
   ];
 }

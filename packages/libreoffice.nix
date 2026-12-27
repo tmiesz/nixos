@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    libreoffice
+  environment.systemPackages = [
+    pkgs.libreoffice
   ];
 }

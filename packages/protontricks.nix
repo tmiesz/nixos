@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    protontricks
+  environment.systemPackages = [
+    pkgs.protontricks
   ];
 }

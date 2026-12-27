@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    nautilus
+  environment.systemPackages = [
+    pkgs.nautilus
   ];
 }
