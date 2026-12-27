@@ -1,25 +1,32 @@
 {
   pkgs,
-  lib,
   ...
 }:
 
 {
-  imports =
-    builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./modules/system)
-    ++ [
-      ./hardware-configuration.nix
+  imports = [
+    ./hardware-configuration.nix
 
-      ./packages/appimage.nix
-      ./packages/docker.nix
-      ./packages/krita.nix
-      ./packages/logseq.nix
-      ./packages/mpv.nix
-      ./packages/niri.nix
-      ./packages/openrgb.nix
-      ./packages/wootility.nix
-      ./packages/zsh.nix
-    ];
+    ./system/audio.nix
+    ./system/boot.nix
+    ./system/fonts.nix
+    ./system/gaming.nix
+    ./system/graphics.nix
+    ./system/system.nix
+    ./system/udev-rules.nix
+
+    ./packages/appimage.nix
+    ./packages/docker.nix
+    ./packages/krita.nix
+    ./packages/logseq.nix
+    ./packages/mpv.nix
+    ./packages/niri.nix
+    ./packages/openrgb.nix
+    ./packages/spotify.nix
+    ./packages/wootility.nix
+    ./packages/zed-editor.nix
+    ./packages/zsh.nix
+  ];
 
   services.xserver.xkb = {
     layout = "us";

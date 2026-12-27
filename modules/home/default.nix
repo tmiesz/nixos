@@ -5,10 +5,8 @@
 
   programs = {
     librewolf.enable = true;
-    obsidian.enable = true;
     ssh.enable = true;
     git.enable = true;
-    zed-editor.enable = true;
     foot.enable = true;
     zsh.enable = true;
     starship.enable = true;
