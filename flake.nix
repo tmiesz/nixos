@@ -14,11 +14,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    obsidian-extensions = {
-      url = "github:karaolidis/nix-obsidian-extensions";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # TODO: encryption
     # or agenix?
     # sops-nix = {
@@ -37,7 +32,6 @@
       nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
         specialArgs = { inherit inputs; };
         modules = [
-          { nixpkgs.overlays = [ inputs.obsidian-extensions.overlays.default ]; }
           ./configuration.nix
           ./noctalia.nix
 
