@@ -13,6 +13,7 @@
       ./packages/appimage.nix
       ./packages/docker.nix
       ./packages/krita.nix
+      ./packages/logseq.nix
       ./packages/niri.nix
       ./packages/openrgb.nix
       ./packages/wootility.nix

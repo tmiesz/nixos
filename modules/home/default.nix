@@ -28,7 +28,6 @@
     nautilus
     protontricks
     godot
-    logseq
     libreoffice
   ];
 }
