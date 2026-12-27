@@ -1,5 +1,6 @@
 {
   programs.git = {
+    enable = true;
     settings = {
       user = {
         name = "Tomasz Mieszkowicz";
@@ -17,7 +18,7 @@
       };
 
       commit = {
-        template = "${./git/gittemplate}";
+        template = "${../config/git/gittemplate}";
       };
 
       status = {
