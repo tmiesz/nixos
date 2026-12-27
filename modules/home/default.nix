@@ -1,4 +1,4 @@
-{ pkgs, lib, ... }:
+{ lib, ... }:
 
 {
   imports = builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./settings);
@@ -17,14 +17,4 @@
     tmux.enable = true;
     direnv.enable = true;
   };
-
-  home.packages = with pkgs; [
-    spotify
-    netflix
-    liquidctl
-    nautilus
-    protontricks
-    godot
-    libreoffice
-  ];
 }
