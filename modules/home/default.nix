@@ -29,7 +29,6 @@
     protontricks
     godot
     logseq
-    krita
     libreoffice
   ];
 }

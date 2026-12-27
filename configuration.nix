@@ -9,7 +9,14 @@
     builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./modules/system)
     ++ [
       ./hardware-configuration.nix
-      ./modules/packages/wootility.nix
+
+      ./packages/appimage.nix
+      ./packages/docker.nix
+      ./packages/krita.nix
+      ./packages/niri.nix
+      ./packages/openrgb.nix
+      ./packages/wootility.nix
+      ./packages/zsh.nix
     ];
 
   services.xserver.xkb = {
