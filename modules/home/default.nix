@@ -4,7 +4,6 @@
   imports = builtins.filter (lib.hasSuffix ".nix") (lib.filesystem.listFilesRecursive ./settings);
 
   programs = {
-    librewolf.enable = true;
     ssh.enable = true;
     git.enable = true;
     foot.enable = true;
@@ -13,7 +12,6 @@
     nix-your-shell.enable = true;
     zoxide.enable = true;
     neovim.enable = true;
-    discord.enable = true;
     tmux.enable = true;
     direnv.enable = true;
   };

@@ -16,10 +16,12 @@
     ./system/udev-rules.nix
 
     ./packages/appimage.nix
+    ./packages/discord.nix
     ./packages/docker.nix
     ./packages/godot.nix
     ./packages/krita.nix
     ./packages/libreoffice.nix
+    ./packages/librewolf.nix
     ./packages/liquidctl.nix
     ./packages/logseq.nix
     ./packages/mpv.nix
