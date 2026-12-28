@@ -1,6 +1,4 @@
 binds {
-
-    Mod+Slash { show-hotkey-overlay; }
     Mod+Space repeat=false { toggle-overview; }
 
     // Apps
@@ -23,8 +21,6 @@ binds {
     // Move Windows
     Mod+Ctrl+H { move-column-left-or-to-monitor-left; }
     Mod+Ctrl+L { move-column-right-or-to-monitor-right; }
-    // Mod+Ctrl+K { move-column-up; }
-    // Mod+Ctrl+J { move-column-down; }
 
     // Workspaces
     Mod+1 { focus-workspace 1; }
