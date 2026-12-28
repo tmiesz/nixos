@@ -32,7 +32,6 @@
     ./packages/protontricks.nix
     ./packages/spotify.nix
     ./packages/wootility.nix
-    ./packages/zed-editor.nix
     ./packages/zsh.nix
   ];
 
